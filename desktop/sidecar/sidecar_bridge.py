@@ -6,8 +6,9 @@ Protocol (one JSON object per line, newline-delimited):
   Response:  {"type":"response","id":int,"ok":bool,"data":...|"error":str}
   Event   :  {"type":"event","name":str,"data":...}
 
-Dev launch:  python sidecar\\sidecar_bridge.py   (INSTAREPORT_ROOT env or
-the repo path below is used to import the instareport package).
+Dev launch:  python sidecar\\sidecar_bridge.py   (INSTAREPORT_ROOT env, or the
+engine root auto-detected from a sibling instareport package, is used to import
+the instareport package; frozen builds bundle it).
 """
 import json
 import os
@@ -15,11 +16,35 @@ import sys
 import threading
 import traceback
 
-REPO = os.environ.get(
-    "INSTAREPORT_ROOT",
-    r"C:\Users\azziz\Downloads\Compressed\InstaReport_v8.7.5",
-)
-if REPO not in sys.path:
+def _resolve_engine_root() -> str | None:
+    """Locate the folder that contains the ``instareport`` package.
+
+    Priority: explicit ``INSTAREPORT_ROOT`` override, then — when running from
+    source — walk up from this script looking for a sibling ``instareport``
+    package. When the bridge is frozen (PyInstaller) the package is bundled
+    into the binary, so no filesystem path is required and this returns None.
+    """
+    if getattr(sys, "frozen", False):
+        return None
+    _env = os.environ.get("INSTAREPORT_ROOT")
+    if _env and os.path.isdir(os.path.join(_env, "instareport")):
+        return _env
+    _names = ("", "InstaReport_v8.7.5", "instareport-engine", "engine")
+    _here = os.path.dirname(os.path.abspath(__file__))
+    for _ in range(6):
+        for _name in _names:
+            _cand = os.path.join(_here, _name) if _name else _here
+            if os.path.isfile(os.path.join(_cand, "instareport", "__init__.py")):
+                return _cand
+        _parent = os.path.dirname(_here)
+        if _parent == _here:
+            break
+        _here = _parent
+    return None
+
+
+REPO = _resolve_engine_root()
+if REPO and REPO not in sys.path:
     sys.path.insert(0, REPO)
 
 for _stream in (sys.stdin, sys.stdout, sys.stderr):
@@ -56,6 +81,7 @@ if _br_dir:
     os.environ["PLAYWRIGHT_BROWSERS_PATH"] = _br_dir
 
 # ── Early init (paths first, then persistence + config) ─────────────────────
+import instareport.utils.constants as _const  # noqa: E402
 from instareport.utils.constants import (  # noqa: E402
     VERSION, PLATFORMS, REPORT_REASONS, MODULES, TABS, init_paths,
 )
@@ -128,7 +154,82 @@ start_scheduler(S.sched_interval)
 
 def _proxy_path() -> str:
     pf = S.proxy_file
-    return pf if os.path.isabs(pf) else os.path.join(REPO, pf)
+    if os.path.isabs(pf):
+        return pf
+    # Frozen builds have no engine checkout (REPO is None); resolve relative
+    # paths against the per-user data dir created by init_paths().
+    base = REPO or os.path.dirname(str(_const.CONFIG_FILE))
+    return os.path.join(base, pf)
+
+
+# ── Entitlement enforcement ──────────────────────────────────────────────────
+# The hub returns a plan's entitlement map via /licenses/validate (see
+# instareport/core/license.py). We surface it to the UI, but ALSO enforce the
+# limits here so a modified frontend or a raw JSON-RPC call cannot exceed the
+# plan. Enforcement fails CLOSED: with no/!valid entitlements the engine falls
+# back to the most restrictive tier.
+
+def _entitlements() -> dict:
+    ent = getattr(LS, "entitlements", None)
+    if not isinstance(ent, dict):
+        from instareport.core.license import FALLBACK_ENTITLEMENTS
+        return dict(FALLBACK_ENTITLEMENTS)
+    return ent
+
+
+def _licensed() -> bool:
+    return bool(getattr(LS, "entitlements", None)) and \
+        _entitlements().get("tier") not in (None, "", "unlicensed")
+
+
+def _limit(name: str, default: int) -> int:
+    """Return a numeric entitlement limit. 0 means unlimited."""
+    try:
+        return max(0, int(_entitlements().get(name, default)))
+    except (TypeError, ValueError):
+        return default
+
+
+def _platform_allowed(key: str) -> bool:
+    plats = _entitlements().get("platforms", "all")
+    if plats == "all" or not isinstance(plats, (list, tuple)):
+        return True
+    return key in plats
+
+
+def _feature_allowed(feature: str) -> bool:
+    feats = _entitlements().get("features", [])
+    return isinstance(feats, (list, tuple)) and feature in feats
+
+
+def _macos_allowed() -> bool:
+    return bool(_entitlements().get("macos", False))
+
+
+def _clamp_workers(requested: int) -> int:
+    try:
+        w = max(1, min(16, int(requested)))
+    except (TypeError, ValueError):
+        w = 1
+    cap = _limit("max_workers", 16)
+    if cap > 0:
+        w = min(w, cap)
+    return w
+
+
+def _enforce_start(target: str, platform: str, workers: int) -> None:
+    """Raise ValueError before a run starts if the plan forbids it."""
+    if not target or not target.strip():
+        raise ValueError("No target set — enter a username")
+    if not _platform_allowed(platform):
+        raise ValueError(
+            f"Your plan does not include {platform}. Upgrade to unlock all platforms."
+        )
+    max_acc = _limit("max_accounts", 0)
+    if max_acc > 0 and len(S.accounts) > max_acc:
+        raise ValueError(
+            f"Your plan allows {max_acc} account(s); you have {len(S.accounts)} loaded."
+        )
 
 
 def _stats() -> dict:
@@ -184,20 +285,23 @@ def _bootstrap() -> dict:
         },
         "accounts": [{"user": u, "pass": p} for u, p in S.accounts],
         "proxies_count": PP.count(),
+        "proxies": PP.snapshot(),
         "license": {"ok": ok, "code": code, "msg": msg},
+        "entitlements": _entitlements(),
         "plugins": plugins,
         "stats": _stats(),
     }
 
 
 def _start_run(target: str, platform: str, reason: str, workers: int) -> dict:
+    _enforce_start(target, platform, workers)
     S.target = target
     S.platform = platform
     S.reason = reason
-    S.workers = max(1, min(16, int(workers)))
+    S.workers = _clamp_workers(workers)
     th = run_mass_report(target, platform, reason, _log_cb)
     threading.Thread(target=_watch_run, args=(th,), daemon=True).start()
-    return {"started": True}
+    return {"started": True, "workers": S.workers}
 
 
 def _stop_run() -> dict:
@@ -228,6 +332,11 @@ def _clear_history() -> dict:
 
 def _save_accounts(accounts: list[dict]) -> dict:
     cleaned = [(a["user"], a["pass"]) for a in accounts if a.get("user")]
+    max_acc = _limit("max_accounts", 0)
+    if max_acc > 0 and len(cleaned) > max_acc:
+        raise ValueError(
+            f"Your plan allows {max_acc} account(s); {len(cleaned)} were provided."
+        )
     with ACCOUNTS_LOCK:
         S.accounts = cleaned
     save_config()
@@ -241,12 +350,24 @@ def _proxy_refresh() -> dict:
     return {"count": n}
 
 
+def _save_proxies(proxies: list[str]) -> dict:
+    cleaned = [ln.strip() for ln in proxies if ln.strip() and not ln.strip().startswith("#")]
+    path = _proxy_path()
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(cleaned))
+        if cleaned:
+            f.write("\n")
+    n = PP.load(path)
+    _log_cb(f"Proxies saved: {n}", "ok")
+    return {"count": n}
+
+
 def _license_activate(code: str) -> dict:
     ok, msg = LS.validate(code)
     if ok:
         LS.save(code)
         _log_cb("License activated", "ok")
-    return {"ok": ok, "msg": msg}
+    return {"ok": ok, "msg": msg, "entitlements": _entitlements()}
 
 
 def _plugin_toggle(key: str, enabled: bool) -> dict:
@@ -302,7 +423,7 @@ def _set_target(target: str) -> dict:
 
 
 def _set_workers(workers: int) -> dict:
-    S.workers = max(1, min(16, int(workers)))
+    S.workers = _clamp_workers(workers)
     return {"workers": S.workers}
 
 
@@ -336,6 +457,7 @@ HANDLERS = {
     "clear_history": _clear_history,
     "save_accounts": _save_accounts,
     "proxy_refresh": _proxy_refresh,
+    "save_proxies": _save_proxies,
     "license_activate": _license_activate,
     "plugin_toggle": _plugin_toggle,
     "plugins_refresh": _plugins_refresh,

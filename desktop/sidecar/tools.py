@@ -519,10 +519,10 @@ _OPTION_FN = {
 # ── Runners ──────────────────────────────────────────────────────────────────
 
 def _export_path(ext: str, prefix: str) -> str:
-    d = os.path.join(
-        os.environ.get("INSTAREPORT_ROOT", r"C:\Users\azziz\Downloads\Compressed\InstaReport_v8.7.5"),
-        "exports",
+    root = os.environ.get("INSTAREPORT_ROOT") or os.path.join(
+        os.path.expanduser("~"), ".instareport"
     )
+    d = os.path.join(root, "exports")
     os.makedirs(d, exist_ok=True)
     return os.path.join(d, f"{prefix}_{time.strftime('%Y%m%d_%H%M%S')}.{ext}")
 
@@ -1312,6 +1312,57 @@ _TABLE_KEYS = {
 }
 
 
+# ── Entitlement gating (mirrors the bridge; fails closed) ────────────────────
+# Each gated tool maps to a capability group the hub grants per plan
+# (see backend/app/config.py PLAN_ENTITLEMENTS "features"). Tools not listed
+# are part of the always-available "core" group. KEEP IN SYNC with
+# src/store.ts TOOL_FEATURE.
+_TOOL_FEATURE = {
+    "timed_strikes": "scheduling",
+    "batch_processor": "batch",
+    "account_groups": "batch",
+    "report_templates": "batch",
+    "history_csv": "exports",
+    "export_html": "exports",
+    "report_history": "exports",
+    "screenshot_gallery": "exports",
+    "distributed": "proxies",
+    "proxy_rotate": "proxies",
+    "net_spoof": "proxies",
+    "stealth": "antidetect",
+    "dark_pattern": "antidetect",
+    "behavior": "antidetect",
+    "canvas_spoof": "antidetect",
+    "webrtc_block": "antidetect",
+    "tls_fp": "antidetect",
+    "header_forge": "antidetect",
+    "safe_mode": "antidetect",
+    "fingerprint": "antidetect",
+    "telegram_bot": "telegram_bot",
+    "vip_bypass": "vip",
+    "identity_swap": "vip",
+    "twofa_bypass": "vip",
+    "ip_resolve": "vip",
+    "force_report": "vip",
+    "turbo_queue": "vip",
+}
+
+
+def _ent_feature_allowed(feature: str) -> bool:
+    try:
+        from sidecar_bridge import _feature_allowed
+    except Exception:
+        # When imported as a standalone module (tests), read LS directly.
+        try:
+            from instareport.core.license import LS
+            ent = getattr(LS, "entitlements", None) or {}
+            feats = ent.get("features", [])
+            return isinstance(feats, (list, tuple)) and feature in feats
+        except Exception:
+            return False
+    return _feature_allowed(feature)
+
+
 def run_tool(key: str, values: dict | None = None) -> dict:
     values = values or {}
     schema = SCHEMAS.get(key)
@@ -1319,6 +1370,9 @@ def run_tool(key: str, values: dict | None = None) -> dict:
         return {"message": f"Unknown tool: {key}"}
     if not schema.get("available", True):
         return {"message": "Not available in this build"}
+    feature = _TOOL_FEATURE.get(key)
+    if feature and not _ent_feature_allowed(feature):
+        return {"message": f"'{feature}' is not included in your plan — upgrade to unlock this tool."}
     if key in _TABLE_KEYS:
         return _TABLE_KEYS[key](values)
     if key in _FORM_KEYS:

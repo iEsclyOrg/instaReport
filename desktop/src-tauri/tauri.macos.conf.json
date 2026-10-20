@@ -1,7 +1,6 @@
 {
   "bundle": {
     "targets": ["dmg", "app"],
-    "externalBin": [],
     "macOS": {
       "minimumSystemVersion": "11.0",
       "dmg": {

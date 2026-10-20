@@ -15,6 +15,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The engine folder (contains the `instareport` package + requirements.txt)
+      # is a separate source tree. Point vars.ENGINE_REPO at it (e.g.
+      # "owner/repo") and optionally vars.ENGINE_REF; without it the sidecar
+      # step cannot build and the bundle would ship without a backend.
+      - name: Checkout engine
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.ENGINE_REPO }}
+          ref: ${{ vars.ENGINE_REF || 'main' }}
+          path: engine
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
@@ -23,6 +34,17 @@ jobs:
       - name: Install frontend dependencies
         working-directory: desktop
         run: npm ci
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build Python sidecar
+        working-directory: desktop
+        env:
+          INSTAREPORT_ROOT: ${{ github.workspace }}/engine
+        run: python sidecar/build_sidecar.py --target aarch64-apple-darwin
 
       - name: Setup Rust
         uses: dtolnay/rust-toolchain@stable
@@ -34,15 +56,53 @@ jobs:
         with:
           workspaces: desktop/src-tauri
 
-      - name: Create empty browsers dir (resource path required by base config)
-        working-directory: desktop
-        run: mkdir -p sidecar/browsers
-
-      - name: Build Tauri app
+      # Build WITHOUT a signing identity. Passing an empty
+      # APPLE_SIGNING_IDENTITY still makes Tauri invoke codesign and fail; the
+      # env var must be absent so the bundle step skips signing entirely.
+      - name: Build Tauri app (unsigned)
         working-directory: desktop
         run: npx tauri build --target aarch64-apple-darwin
         env:
-          APPLE_SIGNING_IDENTITY: "-"
+          APPLE_SIGNING_IDENTITY: ${{ vars.APPLE_SIGNING_IDENTITY }}
+
+      # The bundled sidecar is a PyInstaller one-folder binary with an unsigned
+      # Python runtime. It relies on dlopen()-ing libraries that do not share
+      # the app's Team ID, which the hardened runtime blocks. Ad-hoc signing
+      # (`-`) never enables the hardened runtime, so the backend loads.
+      - name: Ad-hoc sign the app bundle
+        working-directory: desktop
+        run: |
+          set -euo pipefail
+          APP=$(find src-tauri/target/aarch64-apple-darwin/release/bundle/macos -name "*.app" -maxdepth 1 | head -1)
+          if [ -z "$APP" ]; then echo "No .app bundle found"; exit 1; fi
+          echo "Signing $APP"
+          IDENTITY="${APPLE_SIGNING_IDENTITY:--}"
+          codesign --force --deep --options runtime \
+            --entitlements src-tauri/entitlements.plist \
+            --sign "$IDENTITY" "$APP"
+          echo "=== verify ==="
+          codesign --verify --deep --strict --verbose=4 "$APP" 2>&1 || true
+          codesign -dv --verbose=4 "$APP" 2>&1 || true
+        env:
+          APPLE_SIGNING_IDENTITY: ${{ vars.APPLE_SIGNING_IDENTITY }}
+
+      # Tauri builds the DMG before the manual signing step, so rebuild a fresh
+      # DMG from the signed .app to guarantee the shipped image carries the
+      # signature.
+      - name: Rebuild signed DMG
+        working-directory: desktop
+        run: |
+          set -euo pipefail
+          APP=$(find src-tauri/target/aarch64-apple-darwin/release/bundle/macos -name "*.app" -maxdepth 1 | head -1)
+          STAGE=$(mktemp -d)
+          cp -R "$APP" "$STAGE/"
+          ln -s /Applications "$STAGE/Applications"
+          OUT="src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/InstaReport_${GITHUB_REF_NAME#v}_aarch64.dmg"
+          rm -f src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/*.dmg
+          hdiutil create -volname "InstaReport" -srcfolder "$STAGE" -ov -format UDZO "$OUT"
+          echo "=== DMG ==="
+          ls -la "$OUT"
+          shasum -a 256 "$OUT" || true
 
       - name: List artifacts
         working-directory: desktop
