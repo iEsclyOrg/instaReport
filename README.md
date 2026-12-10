@@ -18,170 +18,186 @@ Originally created under the **Credly** project, later known as **iEscly**, now 
 
 ---
 
-[![Official Website](https://img.shields.io/badge/🌐_Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://iescly.duckdns.org)
-[![Purchase License](https://img.shields.io/badge/💎_Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://iescly.duckdns.org/pricing)
+[![Official Website](https://img.shields.io/badge/Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://web-production-3542185d.up.railway.app)
+[![Purchase License](https://img.shields.io/badge/Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://web-production-3542185d.up.railway.app/pricing)
 [![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@instaReportV2Bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/instaReportV2Bot)
+[![Discord Bot](https://img.shields.io/badge/Discord_Bot-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/)
 [![GitHub](https://img.shields.io/badge/GitHub-Official_Repository-181717?style=for-the-badge&logo=github)](https://github.com/iEsclyOrg/InstaReport)
 
 [![GitHub stars](https://img.shields.io/github/stars/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/iEsclyOrg/InstaReport/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/iEsclyOrg/InstaReport/network)
 [![Version](https://img.shields.io/badge/Version-v9.0.4-7c3aed?style=for-the-badge&logo=semver)](https://github.com/iEsclyOrg/InstaReport/releases)
-[![GitHub last commit](https://img.shields.io/github/last-commit/iEsclyOrg/InstaReport?style=for-the-badge&color=16a34a)](https://github.com/iEsclyOrg/InstaReport/commits/main)
+[![GitHub last commit](https://img.shields.io/github/last-commit/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=16a34a)](https://github.com/iEsclyOrg/InstaReport/commits/main)
+[![License](https://img.shields.io/badge/License-Proprietary-7c3aed?style=for-the-badge&logo=shield)](LICENSE_GUIDE.md)
 
 </div>
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
-- [⭐ Official Repository](#-official-repository)
-- [📖 Project History](#-project-history)
-- [⚠️ Beware of Fake Copies](#-beware-of-fake-copies)
-- [🚀 Why Choose InstaReport?](#-why-choose-instareport)
-- [✨ Key Features](#-key-features)
-- [🌍 Platform Compatibility](#-platform-compatibility)
-- [🎯 What Can InstaReport Do?](#-what-can-instareport-do)
-- [🔧 Supported Report Reasons](#-supported-report-reasons)
-- [📥 Installation](#-installation)
-- [🔑 License Activation](#-license-activation)
-- [🤖 Telegram Bot](#-telegram-bot)
-- [🎮 Discord Bot](#-discord-bot)
-- [🔒 Security & Privacy](#-security--privacy)
-- [📸 Screenshots](#-screenshots)
-- [❓ Frequently Asked Questions](#-frequently-asked-questions)
-- [📚 Documentation](#-documentation)
-- [❤️ Community](#-community)
-- [📢 Updates & Changelog](#-updates--changelog)
-- [📄 Terms & Disclaimer](#-terms--disclaimer)
-
----
-
-## ⭐ Official Repository
-
-Welcome to the **official GitHub repository** of **InstaReport**.
-
-InstaReport is a premium social media automation project that has been under **continuous development since 2021**. It combines an automated reporting engine, account management workflows, a full Telegram bot, profile lookup utilities and a secure online license system into one cross-platform product.
-
-If you previously used **Credly** or **iEscly**, you are in the correct place — the project has simply evolved under a new identity.
-
-> This repository is the **only official GitHub home** of InstaReport. Any other repository claiming to be official should be reported.
+- [Official Repository](#official-repository)
+- [Project History](#project-history)
+- [Beware of Fake Copies](#beware-of-fake-copies)
+- [Why Choose InstaReport?](#why-choose-instareport)
+- [Key Features](#key-features)
+- [Engine Highlights](#engine-highlights)
+- [Platform Compatibility](#platform-compatibility)
+- [Supported Platforms](#supported-platforms)
+- [What Can InstaReport Do?](#what-can-instareport-do)
+- [Supported Report Reasons](#supported-report-reasons)
+- [Installation](#installation)
+- [License Activation](#license-activation)
+- [Telegram Bot](#telegram-bot)
+- [Discord Bot](#discord-bot)
+- [Security & Privacy](#security--privacy)
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [Documentation](#documentation)
+- [Community](#community)
+- [Updates & Changelog](#updates--changelog)
+- [Terms & Disclaimer](#terms--disclaimer)
 
 ---
 
-## 📖 Project History
+## Official Repository
 
-The history of InstaReport spans multiple years of active development.
+This repository is the **only** official source of InstaReport builds and documentation.
 
-| Year | Brand |
-|------|-------|
-| 2021 | **Credly** |
-| 2022 – 2026 | **iEscly** |
-| 2026 – Present | **iEsclyDev** |
+**Official channels:**
 
-Thousands of hours have gone into building, maintaining, improving and supporting this software across multiple platforms. This repository represents the latest official release.
+- **Website / License hub:** <https://web-production-3542185d.up.railway.app>
+- **GitHub repository:** [github.com/iEsclyOrg/InstaReport](https://github.com/iEsclyOrg/InstaReport)
+- **Telegram bot:** [@instaReportV2Bot](https://t.me/instaReportV2Bot)
+- **Telegram channel:** [@iEscly](https://t.me/iEscly)
+- **Support:** [@iEscly](https://t.me/iEscly) on Telegram
 
----
-
-## ⚠️ Beware of Fake Copies
-
-Due to the popularity of the project, there are unofficial repositories, fake sellers and impersonators online.
-
-**Always verify you are using the official resources listed below** before downloading software or purchasing a license.
-
-| Official Resource | Link |
-|-------------------|------|
-| 🌐 Official Website | <https://iescly.duckdns.org> |
-| ⭐ Official GitHub | <https://github.com/iEsclyOrg/InstaReport> |
-| 💬 Official Telegram | <https://t.me/iescly> |
-| 🎮 Official Discord | <https://discord.com/invite/v6ebT5aFx> |
-| 📺 Official YouTube | <https://youtube.com/@iEscly> |
-| 📸 Official Instagram | <currently no ig> |
+Anything distributed outside these channels is **not** an official build.
 
 ---
 
-## 🚀 Why Choose InstaReport?
+## Project History
 
-Unlike many public scripts or abandoned projects, InstaReport receives continuous updates, feature improvements and long-term support.
+InstaReport has been under active development since 2021. The project has passed through several identities:
 
-- ✅ Active development since 2021
-- ✅ Regular feature releases
-- ✅ Cross-platform compatibility
-- ✅ Telegram integration
-- ✅ Premium licensing
-- ✅ Dedicated customer support
-- ✅ Frequent bug fixes
-- ✅ Standalone binaries — no complicated setup
+- **Credly** - the original project name.
+- **iEscly** - the developer handle the project was known by for several years.
+- **InstaReport** - the current public product name, maintained by **iEsclyDev**.
 
-InstaReport has remained under active development since **2021**, making it one of the longest-maintained projects in its category. Instead of releasing unfinished software and disappearing, every major release builds upon years of previous work.
+The desktop application was originally a Python/Tk tool. It has since been rebuilt as a native application: a **Tauri 2 + React + TypeScript** shell driving a **Rust engine** through WebDriver. No Python runtime, no `pip install`, no browser setup — the installer ships everything it needs, including its own WebDriver.
 
 ---
 
-## ✨ Key Features
+## Beware of Fake Copies
 
-| Feature | Included |
-|---------|----------|
-| 🚀 Automated Reporting Engine | ✅ |
-| 🛡 Account Management Workflows | ✅ |
-| 🤖 Telegram Bot | ✅ |
-| 🎮 Discord Bot | ✅ |
-| 🔍 Profile Information Lookup | ✅ |
-| 🔑 Secure License System | ✅ |
-| ⚡ Standalone Binaries | ✅ |
-| 🪟 Windows Support | ✅ |
-| 🐧 Linux Support | ✅ |
-| 🤖 Android (Termux) | ✅ |
-| 🔄 Frequent Updates | ✅ |
-| ❤️ Dedicated Support | ✅ |
-| 💎 Multiple License Plans | ✅ |
+InstaReport is distributed **only** through the channels listed above.
 
-### Engine Highlights (v9.0.1)
+Be aware of:
 
-- **Adaptive request timing** — configurable delays with automatic jitter help manage rate limits and improve reliability.
-- **Exponential backoff on retry** — account retries use `min(10 × 2^attempt, 300s)` + random jitter instead of linear steps, greatly improving success rate under rate limits.
-- **Account health pre-check** — before each campaign run, every account is tested for a valid login session. Dead accounts are skipped automatically.
-- **Bulk target import** — load targets from a `.txt` file (one per line, `#` for comments).
-- **Auto-update check** — on startup the app checks GitHub for new releases and offers to open the download page.
-- **Campaign resume support** — campaign progress is saved to SQLite, ready for resume in a future release.
-- **Proxy support** — configurable proxies with automatic blacklisting after repeated failures.
-- **2FA / OTP handling** — Telegram-based OTP collection with a 120-second timeout window.
-- **Safe & compatibility modes** — toggleable safe-mode and compatibility-mode operation for reliable session handling.
+- Third-party "resellers" offering licenses or builds at unofficial prices.
+- Mirrored or repackaged installers (these are frequently tampered with).
+- Unofficial Telegram accounts, Discord servers, or websites claiming to sell licenses.
+- "Leaked source" repositories — the real codebase is not public, and copies claiming otherwise are not genuine.
+
+If you are unsure whether something is official, ask on the [official Telegram channel](https://t.me/iEscly) before buying or installing.
 
 ---
 
-## 🌍 Platform Compatibility
+## Why Choose InstaReport?
+
+- **No dependencies** - install and run. No Python, no Playwright setup, no browser downloads.
+- **12 platforms** from one interface - Instagram, YouTube, X/Twitter, TikTok, Facebook, Snapchat, Telegram, Discord, Reddit, Threads, Gmail and WhatsApp.
+- **Managed sessions** - cookie sessions are stored per account, so accounts stay signed in across restarts.
+- **Plan-aware** - your plan decides accounts, workers, devices, platforms and which tools unlock. The app enforces it.
+- **Run anywhere** - desktop app (Windows, Linux, macOS) or the Telegram and Discord bots, with the same engine and the same license.
+- **Transparent licensing** - pay once, keep the license. Renew or upgrade from the dashboard.
+
+---
+
+## Key Features
+
+- **Multi-platform reporting** - drive each platform's own report and appeal flows through automated browser sessions.
+- **WhatsApp Web reporting** - pair a phone by QR, then report a contact, unknown number or group from inside an existing chat.
+- **Session management** - per-account persisted sessions, cookie injection, and session rebuilds.
+- **Account rotation** - spread work across many accounts with per-account cooldowns and retries.
+- **Proxy support** - proxy pool with rotation, health checks, latency sorting and automatic blacklisting.
+- **Anti-detection** - stealth mode, human-like timing, canvas/WebRTC/TLS fingerprint control, locale and user-agent rotation.
+- **Campaign control** - burst and batch modes, queue priority, force-report, timed scheduling, emergency stop.
+- **Account utilities** - groups, report templates, account health, 2FA handling, captcha modes.
+- **Lookups** - profile scanning, IP resolution, device fingerprint, link tracing, breach lookups.
+- **Evidence and history** - screenshots, full run history, CSV and standalone HTML export.
+- **Bots** - the same engine over Telegram and Discord, with per-user configuration.
+
+---
+
+## Engine Highlights
+
+- **Adaptive request timing** - configurable delays with automatic jitter to manage rate limits.
+- **Exponential backoff on retries** - per-account retry budgets with jitter instead of linear steps.
+- **Account health pre-check** - dead sessions are detected and skipped before a run starts.
+- **Per-account cooldowns** - an account that just reported is not reused immediately.
+- **Proxy rotation with blacklisting** - failing proxies are dropped after repeated failures and re-checked by latency.
+- **Session persistence** - signed-in state is written per account, so runs don't re-authenticate every time.
+- **2FA / OTP handling** - a 2FA challenge during login is surfaced to the operator for completion.
+- **Captcha handling** - manual solve, or API modes for supported services.
+- **Bulk targets** - load a list of targets and run them in sequence.
+- **Real-time output** - a live console stream with per-worker status and running counters.
+
+---
+
+## Platform Compatibility
 
 | Platform | Status |
 |----------|--------|
-| 🪟 Windows 10 | ✅ Supported |
-| 🪟 Windows 11 | ✅ Supported |
-| 🐧 Ubuntu | ✅ Supported |
-| 🐉 Kali Linux | ✅ Supported |
-| 🐧 Debian | ✅ Supported |
-| 🍎 macOS (Apple Silicon) | ✅ Supported |
-| 🤖 Android (Termux) | ✅ Supported |
-| 💬 Telegram Bot | ✅ Supported |
-| 🎮 Discord Bot | ✅ Supported |
-| 🚧 Future Platforms | 🚧 Planned |
+| Windows 10 | Supported |
+| Windows 11 | Supported |
+| Linux (deb) | Supported |
+| Linux (AppImage) | Supported |
+| macOS (Apple Silicon) | Supported - included with 1-Year and Lifetime plans |
+| macOS (Intel) | Supported - included with 1-Year and Lifetime plans |
+| Android | Via the Telegram / Discord bots, or contact [@iEscly](https://t.me/iEscly) for a device build |
+| iOS | Via the Telegram / Discord bots, or contact [@iEscly](https://t.me/iEscly) for a device build |
+
+The desktop application bundles its own WebDriver and browser automation. There is nothing to install separately.
 
 ---
 
-## 🎯 What Can InstaReport Do?
+## Supported Platforms
+
+| Platform | Reporting targets |
+|----------|-------------------|
+| Instagram | Profile, post, comment, story, reel |
+| YouTube | Channel, video |
+| X / Twitter | Profile, tweet |
+| TikTok | Profile, video |
+| Facebook | Profile, page, post |
+| Snapchat | Profile |
+| Threads | Profile, post |
+| Reddit | User, subreddit, post |
+| Discord | User, server (Trust & Safety intake) |
+| Telegram | Channel, bot, group |
+| Gmail | Email account (Google abuse intake) |
+| WhatsApp | Contact, unknown number, group (WhatsApp Web) |
+
+---
+
+## What Can InstaReport Do?
 
 | Category | Description |
 |----------|-------------|
-| 🚀 Reporting Engine | Automated reporting workflows with configurable behaviour, workers and retries |
-| 🛡 Account Management | Tools designed to assist with account management workflows |
-| 📱 Telegram Integration | Execute supported operations directly from Telegram, 24/7 |
-| 🎮 Discord Integration | Run the same operations directly from a Discord server |
-| 🔍 Profile Utilities | Public profile information lookup tools |
-| 🔑 License System | Secure online license activation and verification |
-| ⚡ Standalone Binaries | No complicated installation required |
-| 📂 Bulk Import | Load multiple targets from a text file |
-| 🌍 Cross Platform | Windows, Linux and Android (Termux) |
+| Reporting Engine | Automated reporting workflows with configurable behaviour, workers and retries |
+| Appeal / Unban | Submit appeals through each platform's own review process |
+| Account Management | Groups, sessions, health checks, 2FA handling, captcha configuration |
+| Telegram Integration | The same engine over Telegram, 24/7 |
+| Discord Integration | The same engine over a Discord server |
+| Profile Utilities | Public profile information lookup tools |
+| License System | Secure online license activation and verification with hardware binding |
+| Standalone Binaries | No complicated installation required |
+| Bulk Import | Load multiple targets from a text file |
+| Cross Platform | Windows, Linux, macOS, plus Telegram and Discord bots |
 
 ---
 
-## 🔧 Supported Report Reasons
+## Supported Report Reasons
 
 | Reason |
 |--------|
@@ -196,29 +212,25 @@ InstaReport has remained under active development since **2021**, making it one 
 
 ---
 
-## 📥 Installation
+## Installation
 
-Choose your preferred platform.
+### Desktop application
 
-### 🪟 Windows
+Once your payment clears, the **Downloads tab in your dashboard** lists the installer for every platform:
 
-1. Download the latest Windows installer from the [GitLab release](https://gitlab.com/iEsclyDev/InstaReport/-/releases) (also listed under [GitHub Releases](https://github.com/iEsclyOrg/InstaReport/releases)).
-2. Run:
+- **Windows** - `.exe` installer (Windows 10 / 11)
+- **macOS** - `.dmg` (Intel + Apple Silicon; included with 1-Year and Lifetime plans)
+- **Linux** - `AppImage` and `.deb`
 
-```
-InstaReport-installer-Windows-x86_64.exe
-```
+Install, launch, enter your license key. Done - no additional dependencies.
 
+#### Windows
+
+1. Download the installer from your dashboard.
+2. Run `InstaReport-installer-Windows-x86_64.exe`.
 3. Enter your license key.
-4. Done — no additional dependencies required.
 
-### 🐧 Linux
-
-1. Download the latest Linux packages from the [GitLab release](https://gitlab.com/iEsclyDev/InstaReport/-/releases) (also listed under [GitHub Releases](https://github.com/iEsclyOrg/InstaReport/releases)):
-   - `InstaReport-Linux-x86_64.deb` — Debian/Ubuntu package
-   - `InstaReport-Linux-x86_64.AppImage` — portable AppImage
-
-2. Install the `.deb`:
+#### Linux
 
 ```bash
 sudo apt install ./InstaReport-Linux-x86_64.deb
@@ -232,296 +244,162 @@ chmod +x InstaReport-Linux-x86_64.AppImage
 ./InstaReport-Linux-x86_64.AppImage
 ```
 
-> If FUSE is unavailable, run with `APPIMAGE_EXTRACT_AND_RUN=1 ./InstaReport-Linux-x86_64.AppImage`.
+> If FUSE is unavailable: `APPIMAGE_EXTRACT_AND_RUN=1 ./InstaReport-Linux-x86_64.AppImage`
 
+#### macOS
+
+1. Download the `.dmg` from your dashboard.
+2. Drag InstaReport to Applications.
 3. Enter your license key.
-4. Done — Playwright Chromium is bundled, no Python/browser installation required.
-
-### 🍎 macOS (Apple Silicon)
-
-> The macOS build is a Tauri 2 app that runs the Python reporting engine as a bundled sidecar. Since **v9.0.4** the DMG ships the full engine (`sidecar-bridge`) together with the Playwright Chromium `browsers` folder, so profile scanning and local browser automation work on macOS without any extra setup.
-
-1. Download `InstaReport_9.0.4_aarch64.dmg` from the [GitLab release](https://gitlab.com/iEsclyDev/InstaReport/-/releases/v9.0.4mac) (also listed under [GitHub Releases](https://github.com/iEsclyOrg/InstaReport/releases)).
-2. Open the `.dmg` file and drag **InstaReport** into your **Applications** folder.
-3. On first launch, macOS will block the app because it is **ad-hoc signed** (not notarized). To open it:
-   - **Right-click** (or Control-click) the InstaReport app in Applications
-   - Select **Open** from the context menu
-   - Click **Open** in the security dialog
-4. Enter your license key.
-5. Done — requires macOS 11.0 (Big Sur) or later, Apple Silicon (M1/M2/M3/M4/M5).
-
-### 🤖 Android (Termux)
-
-> The Termux (Python) build is distributed through **official channels only**. Do not install from third-party mirrors, sellers or clone URLs — there is no public source repository.
-
-```bash
-pkg update
-pkg install python
-
-# Download the official Termux build from the official Telegram channel:
-#   https://t.me/iescly
-# (This is the ONLY place the build is distributed. If it is not listed
-# there yet, it is not available — do not use third-party mirrors.)
-
-# After extracting the downloaded build into this folder:
-pip install -r requirements.txt
-python InstaReport.py
-```
-
-### 💬 Telegram Bot
-
-The cloud-hosted Telegram bot is available at [@instaReportV2Bot](https://t.me/instaReportV2Bot). No installation required — activate your license and use it from any device.
 
 ---
 
-## 🔑 License Activation
+## License Activation
 
-1. Purchase a license from the [official pricing page](https://iescly.duckdns.org/pricing).
-2. Launch InstaReport.
-3. Enter your activation key.
+1. Purchase a license from the [official pricing page](https://web-production-3542185d.up.railway.app/pricing).
+2. Download the installer from your dashboard.
+3. Launch InstaReport and enter your activation key.
 4. Begin using supported features.
 
-Licenses are validated **online** and bound to your device hardware ID. One license key is validated against a secure licensing API (`iescly.duckdns.org`) that returns your plan and expiry date.
+Licenses are validated **online** and bound to your device hardware ID. Your plan (accounts, workers, devices, platforms and unlocked tools) comes back with the validation, and the application enforces it.
 
 ---
 
-## 🤖 Telegram Bot
+## Telegram Bot
 
-The Telegram bot allows supported operations directly from your phone — fully cloud-hosted and available 24/7.
+The cloud-hosted Telegram bot is available at [@instaReportV2Bot](https://t.me/instaReportV2Bot). No installation required - activate your license and use it from any device.
 
 ### User Commands
 
 | Command | Description |
 |---------|-------------|
-| `/start` | Show main menu |
-| `/menu` | Open main menu |
-| `/activate CODE` | Activate license |
-| `/status` | Current config & stats |
-| `/report <target>` | Start a report |
-| `/stop` | Stop all reports |
-| `/accounts` | Manage accounts |
-| `/config` | View / edit settings |
-| `/history [n]` | Recent runs |
-| `/schedule` | Auto-report scheduling |
+| `/start` | Show the main menu |
+| `/activate CODE` | Activate your license |
+| `/menu` | Open the main menu |
+| `/status` | Current configuration and session state |
+| `/report <target>` | Run a report campaign |
+| `/stop` | Stop your active report |
+| `/accounts` | Manage reporting accounts |
+| `/config` | View or change settings |
+| `/history` | Recent runs |
+| `/schedule` | Scheduled reporting |
 | `/favorites` | Saved targets |
-| `/lookup` | Scrape public profile stats |
-| `/unban` | Submit an appeal to a platform |
-| `/balance` | Check balance |
-| `/refund` | Request a refund |
-| `/help` | Show this message |
+| `/lookup` | Look up public profile information |
+| `/unban` | Submit an appeal |
+| `/help` | Full command list |
 
 ### Admin Commands
 
 | Command | Description |
 |---------|-------------|
-| `/users` | Manage users |
+| `/users` | List licensed users |
 | `/ban` | Ban a user |
 | `/broadcast` | Broadcast a message |
-| `/banpay` | Manage ban/pay orders |
-| `/admin_pending` | Review pending requests |
-| `/admin_approve` | Approve a request |
-| `/admin_reject` | Reject a request |
-| `/set_balance` | Set user balance |
-| `/migrate_balances` | Migrate balances |
-
-Premium users unlock additional commands through their activated license.
 
 ---
 
-## 🎮 Discord Bot
+## Discord Bot
 
-The Discord bot provides the same operations directly from your Discord server — fully cloud-hosted and available 24/7.
-
-**Join the server:** <https://discord.com/invite/v6ebT5aFx>
-
-Same license, same engine, same backend as the Telegram bot — activate once and use it from either platform.
+The same engine is available inside Discord — no install, works on phone and desktop, replies are private to you.
 
 ### User Commands
 
 | Command | Description |
 |---------|-------------|
 | `/start` | Welcome screen |
+| `/activate` | Activate your license |
 | `/menu` | Main control panel |
-| `/quickstart` | Guided setup: report, appeal or lookup |
-| `/activate` | Activate your license code |
-| `/report <target>` | Start a report |
+| `/report` | Run a report campaign |
 | `/stop` | Stop your active report |
-| `/resume` | Resume your last interrupted campaign |
-| `/accounts` | Manage your accounts |
-| `/config` | View / edit report settings |
-| `/status` | View config & license info |
-| `/history` | Recent run logs |
-| `/favorites` | Your saved favorite targets |
-| `/fav add <target>` | Add a favorite target |
-| `/fav del <target>` | Remove a favorite target |
-| `/lookup` | Scrape a profile's public stats |
-| `/appeal` | Submit an appeal to a platform |
-| `/balance` | Check your balance |
-| `/refund <amount>` | Request a refund / withdrawal |
-| `/refundstatus` | Refund request history |
-| `/banpay` | Purchase a ban/unban via crypto |
-| `/banstatus` | Ban/unban request history |
-| `/cancel` | Cancel the current action |
-| `/help` | List all commands |
+| `/resume` | Resume an interrupted campaign |
+| `/favorites` | Saved targets |
+| `/lookup` | Look up public profile information |
+| `/appeal` | Submit an appeal |
+| `/status` | Current configuration |
+| `/config` | View or change settings |
+| `/accounts` | Manage reporting accounts |
 
 ### Admin Commands
 
 | Command | Description |
 |---------|-------------|
-| `/admin pending` | List pending ban/refund requests |
-| `/admin approve <id>` | Approve a ban or refund request |
-| `/admin reject <id>` | Reject a ban or refund request |
-| `/setbalance <user> <amount>` | Set a user's balance |
-| `/migrate` | Credit legacy approved ban requests |
-| `/users` | List all licensed users |
-| `/ban <user>` | Revoke a user's license |
-| `/broadcast <msg>` | DM all licensed users |
-
-Premium users unlock additional commands through their activated license.
+| `/admin pending` | List pending requests |
+| `/admin approve` | Approve a request |
+| `/admin reject` | Reject a request |
 
 ---
 
-## 🔒 Security & Privacy
+## Security & Privacy
 
-- **Online license validation** with hardware-ID binding — keys cannot be shared across devices.
+- **Online license validation** with hardware-ID binding - keys cannot be shared across devices.
 - **Credential encryption** using PBKDF2 (480,000 iterations) for local credential storage.
-- **No public code exposure** — the codebase is distributed exclusively through official, license-protected channels.
-- **Rate-limit aware** — exponential backoff and adaptive timing help avoid rate limits and keep accounts healthy.
-- **Account health checks** — invalid sessions are detected and skipped automatically.
+- **No public code exposure** - the codebase is distributed exclusively through official, license-protected channels.
+- **Rate-limit aware** - exponential backoff and adaptive timing help avoid rate limits and keep accounts healthy.
+- **Account health checks** - invalid sessions are detected and skipped automatically.
+- **No cloud dependency for your data** - accounts, sessions and campaign history stay on your machine.
 
-If you discover a security issue, please report it privately — see [SECURITY.md](SECURITY.md).
-
----
-
-## 📸 Screenshots
-
-> Real screenshots of InstaReport are available through our official channels.
-
-### 🖥 Desktop Version
-
-See the [screenshots documentation](docs/screenshots.md) for desktop captures.
-
-### 📱 Telegram Bot
-
-See the [Telegram bot documentation](docs/telegram.md) for a walkthrough of the bot interface.
-
-### 🎬 Live Demonstrations
-
-Project demonstrations, customer work examples and feature previews are regularly shared through our official channels.
-
-- **Official Work Showcase:** <https://t.me/+Q1JOkBB4a5w2MGZh>
-- **Customer Vouches:** <https://t.me/iVouchiEscly>
-- **Official Telegram:** <https://t.me/iescly>
+If you discover a security issue, please report it privately - see [SECURITY.md](SECURITY.md).
 
 ---
 
-## ❓ Frequently Asked Questions
+## Frequently Asked Questions
 
-<details>
-<summary><strong>What is InstaReport?</strong></summary>
+**Is this website the ban/unban tool itself?**
+No. The website is where you buy your license key. The tool runs in the desktop app (Windows, Linux, macOS) and in the Telegram and Discord bots. Buy the key there, activate it here.
 
-InstaReport is a premium social media automation platform developed and maintained by **iEsclyDev**. It provides automated reporting workflows, account management tools and a Telegram bot, with active development since 2021.
+**Do I need to install Python, Playwright, or a browser?**
+No. The installer includes everything it needs, including its own WebDriver.
 
-</details>
+**Where do I download InstaReport?**
+Once your payment clears, open the **Downloads tab** in your dashboard. It lists the installer for every platform — Windows `.exe`, macOS `.dmg`, Linux `AppImage`/`.deb`.
 
-<details>
-<summary><strong>Is this the same project as Credly / iEscly?</strong></summary>
+**What platforms are supported?**
+Instagram, TikTok, X/Twitter, Facebook, Snapchat, YouTube, Telegram, Discord, Threads, Reddit, Gmail and WhatsApp.
 
-Yes. The project began as **Credly** (2021), was rebranded to **iEscly** (2022–2026), and is now published under the **iEsclyDev** organization (2026–present). Your previous version knowledge still applies.
+**Can I use the same license on the bots?**
+Yes. The same key works in the desktop app, the Telegram bot and the Discord bot.
 
-</details>
+**Can I move my license to another machine?**
+Licenses are bound to a hardware ID. Re-activating on a new device rebinds the key within your plan's device limit.
 
-<details>
-<summary><strong>Which platforms are supported?</strong></summary>
-
-Windows 10/11, Ubuntu, Kali Linux, Debian, Android (Termux) and the cloud-hosted Telegram bot.
-
-</details>
-
-<details>
-<summary><strong>Do I need Python installed?</strong></summary>
-
-No. The Windows and Linux standalone binaries require no Python installation.
-
-</details>
-
-<details>
-<summary><strong>How do I get a license?</strong></summary>
-
-Visit the [official pricing page](https://iescly.duckdns.org/pricing) to purchase a license. Licenses are validated online and bound to your device.
-
-</details>
-
-<details>
-<summary><strong>What do I do if I forgot my license or it doesn't work?</strong></summary>
-
-Contact support via the official Telegram channel — see [SUPPORT.md](SUPPORT.md).
-
-</details>
-
-<details>
-<summary><strong>Is there a refund policy?</strong></summary>
-
-See the pricing page and [SUPPORT.md](SUPPORT.md) for the applicable refund terms.
-
-</details>
-
-<details>
-<summary><strong>Where can I see updates and changes?</strong></summary>
-
-Check the [CHANGELOG.md](CHANGELOG.md) or the [online changelog](https://iescly.duckdns.org/changelog).
-
-</details>
+**What happens when my license expires?**
+The application stops until you renew. Your accounts and history stay where they are.
 
 ---
 
-## 📚 Documentation
+## Documentation
 
-| Document | Purpose |
-|----------|---------|
-| [Installation Guide](docs/installation.md) | Step-by-step setup for every platform |
-| [Telegram Bot](docs/telegram.md) | Full bot feature and command reference |
-| [Discord Bot](docs/discord.md) | Discord bot, invite and command reference |
-| [Pricing](docs/pricing.md) | License plans and purchase information |
-| [Architecture](docs/architecture.md) | Engine architecture and technical details |
-| [Troubleshooting](docs/troubleshooting.md) | Common issues and solutions |
-| [Screenshots](docs/screenshots.md) | Visual tour of the product |
-| [FAQ](docs/faq.md) | Extended frequently asked questions |
-| [Changelog](CHANGELOG.md) | Release history |
-| [Roadmap](ROADMAP.md) | Upcoming plans |
-| [Security](SECURITY.md) | How to report vulnerabilities |
-| [Support](SUPPORT.md) | How to get help |
-| [Contributing](CONTRIBUTING.md) | Guidelines for contributions |
+- **Website:** <https://web-production-3542185d.up.railway.app>
+- **Changelog:** <https://web-production-3542185d.up.railway.app/changelog>
+- **Repository changelog:** [CHANGELOG.md](CHANGELOG.md)
+- **Licensing:** [LICENSE_GUIDE.md](LICENSE_GUIDE.md)
+- **Community guidelines:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **Security:** [SECURITY.md](SECURITY.md)
 
 ---
 
-## ❤️ Community
+## Community
 
-The InstaReport community has been growing since 2021.
-
-- 🌐 **Website:** <https://iescly.duckdns.org>
-- 💬 **Telegram:** <https://t.me/iescly>
-- 🎮 **Discord:** <https://discord.com/invite/v6ebT5aFx>
-- 📺 **YouTube:** <https://youtube.com/@iEscly>
-- 📸 **Instagram:** <https://instagram.com/i3scly>
-- ⭐ **GitHub:** <https://github.com/iEsclyOrg/InstaReport>
-- 🎬 **Showcase:** <https://t.me/+Q1JOkBB4a5w2MGZh>
-- ✅ **Vouches:** <https://t.me/iVouchiEscly>
+- **Telegram channel:** [@iEscly](https://t.me/iEscly) - announcements, updates and support.
+- **Telegram bot:** [@instaReportV2Bot](https://t.me/instaReportV2Bot) - run reports from your phone.
+- **Discord:** the Discord bot runs in our community server.
+- **Vouches:** [@ivouchiEscly](https://t.me/ivouchiEscly) - public vouches from buyers.
+- **Support:** [@iEscly](https://t.me/iEscly)
 
 ---
 
-## 📢 Updates & Changelog
+## Updates & Changelog
 
 Every major version introduces improvements in performance, compatibility, stability, user experience, automation, licensing and documentation.
 
 Full changelog:
 
-- **Online:** <https://iescly.duckdns.org/changelog>
+- **Online:** <https://web-production-3542185d.up.railway.app/changelog>
 - **Repository:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
-## 📄 Terms & Disclaimer
+## Terms & Disclaimer
 
 - InstaReport is provided **as-is** without warranty of any kind.
 - You are responsible for complying with the **terms of service** of any platform you use it with.
@@ -532,12 +410,10 @@ Full changelog:
 
 <div align="center">
 
-**InstaReport** — a premium social media automation platform by [iEsclyDev](https://github.com/iEsclyOrg)
+**InstaReport** - a premium social media automation platform by [iEsclyDev](https://github.com/iEsclyOrg)
 
 Originally **Credly**, later **iEscly**, now **InstaReport**.
 
-Copyright © 2021 – 2026 iEsclyDev. All rights reserved.
+Copyright © 2021 - 2026 iEsclyDev. All rights reserved.
 
 </div>
-
-
