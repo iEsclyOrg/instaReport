@@ -12,7 +12,7 @@
 
 ### InstaReport
 
-**Actively developed since 2021** &nbsp;·&nbsp; **Officially maintained by [iEsclyDev](https://github.com/iEsclyOrg)**
+**Actively developed since 2021** &nbsp;·&nbsp; **Officially maintained by [iEsclyORG](https://github.com/iEsclyOrg)**
 
 Originally created under the **Credly** project, later known as **iEscly**, now released as **InstaReport** by **iEsclyDev**.
 
