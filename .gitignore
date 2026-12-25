@@ -15,3 +15,6 @@ desktop/*.db
 # OS files
 .DS_Store
 Thumbs.db
+
+# stale desktop tree (removed upstream; local build leftovers)
+desktop/

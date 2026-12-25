@@ -31,7 +31,7 @@ InstaReport is a cross-platform social media automation platform. The architectu
 │                             ▼                                  │
 │   ┌───────────┐  ┌─────────────┐  ┌──────────────────────┐     │
 │   │  Proxies  │  │ 2FA / OTP   │  │ Licensing API        │     │
-│   │  pool     │  │ collection  │  │ (iescly.duckdns.org) │     │
+│   │  pool     │  │ collection  │  │  (instareport.app)   │     │
 │   └───────────┘  └─────────────┘  └──────────────────────┘     │
 └───────────────────────────────────────────────────────────────┘
 ```

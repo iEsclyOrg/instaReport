@@ -44,7 +44,7 @@ When reporting, please include:
 ## Security Notes for Users
 
 - Only download InstaReport from the **official** resources:
-  - Website: <https://iescly.duckdns.org>
+  - Website: <https://instareport.app>
   - GitHub: <https://github.com/iEsclyOrg/instaReport>
   - Telegram: <https://t.me/iescly>
 - Beware of **fake copies** and impersonators. Always verify the channel before downloading software or purchasing licenses.

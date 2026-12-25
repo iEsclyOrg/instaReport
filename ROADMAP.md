@@ -44,7 +44,7 @@
 User feedback drives prioritization. Share requests through:
 
 - The official Telegram channel: <https://t.me/iescly>
-- The [official website](https://iescly.duckdns.org)
+- The [official website](https://instareport.app)
 
 Feature requests are collected and reviewed against community impact, effort and strategic fit.
 

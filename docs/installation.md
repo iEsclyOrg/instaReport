@@ -18,7 +18,7 @@ InstaReport ships as **standalone binaries** for Windows and Linux, and a **Pyth
 
 | Resource | Link |
 |----------|------|
-| Official Website | <https://iescly.duckdns.org> |
+| Official Website | <https://instareport.app> |
 | Official GitHub | <https://github.com/iEsclyOrg/instaReport> |
 | Official Telegram | <https://t.me/iescly> |
 
@@ -119,7 +119,7 @@ The cloud-hosted Telegram bot is available at [@instaReportV2Bot](https://t.me/i
 
 ## 🔑 License Activation
 
-1. Purchase a license from the [official pricing page](https://iescly.duckdns.org/pricing).
+1. Purchase a license from the [official pricing page](https://instareport.app/pricing).
 2. Launch InstaReport.
 3. Enter your activation key.
 4. The app validates the key online and binds it to your device.

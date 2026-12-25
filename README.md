@@ -18,8 +18,8 @@ Originally created under the **Credly** project, later known as **iEscly**, now 
 
 ---
 
-[![Official Website](https://img.shields.io/badge/Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://web-production-3542185d.up.railway.app)
-[![Purchase License](https://img.shields.io/badge/Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://web-production-3542185d.up.railway.app/pricing)
+[![Official Website](https://img.shields.io/badge/Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://instareport.app)
+[![Purchase License](https://img.shields.io/badge/Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://instareport.app/pricing)
 [![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@instaReportV2Bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/instaReportV2Bot)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/)
 [![GitHub](https://img.shields.io/badge/GitHub-Official_Repository-181717?style=for-the-badge&logo=github)](https://github.com/iEsclyOrg/InstaReport)
@@ -65,7 +65,7 @@ This repository is the **only** official source of InstaReport builds and docume
 
 **Official channels:**
 
-- **Website / License hub:** <https://web-production-3542185d.up.railway.app>
+- **Website / License hub:** <https://instareport.app>
 - **GitHub repository:** [github.com/iEsclyOrg/InstaReport](https://github.com/iEsclyOrg/InstaReport)
 - **Telegram bot:** [@instaReportV2Bot](https://t.me/instaReportV2Bot)
 - **Telegram channel:** [@iEscly](https://t.me/iEscly)
@@ -256,7 +256,7 @@ chmod +x InstaReport-Linux-x86_64.AppImage
 
 ## License Activation
 
-1. Purchase a license from the [official pricing page](https://web-production-3542185d.up.railway.app/pricing).
+1. Purchase a license from the [official pricing page](https://instareport.app/pricing).
 2. Download the installer from your dashboard.
 3. Launch InstaReport and enter your activation key.
 4. Begin using supported features.
@@ -369,8 +369,8 @@ The application stops until you renew. Your accounts and history stay where they
 
 ## Documentation
 
-- **Website:** <https://web-production-3542185d.up.railway.app>
-- **Changelog:** <https://web-production-3542185d.up.railway.app/changelog>
+- **Website:** <https://instareport.app>
+- **Changelog:** <https://instareport.app/changelog>
 - **Repository changelog:** [CHANGELOG.md](CHANGELOG.md)
 - **Licensing:** [LICENSE_GUIDE.md](LICENSE_GUIDE.md)
 - **Community guidelines:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
@@ -394,7 +394,7 @@ Every major version introduces improvements in performance, compatibility, stabi
 
 Full changelog:
 
-- **Online:** <https://web-production-3542185d.up.railway.app/changelog>
+- **Online:** <https://instareport.app/changelog>
 - **Repository:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
