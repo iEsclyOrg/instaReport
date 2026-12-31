@@ -22,7 +22,7 @@ Real screenshots and live demonstrations of InstaReport are shared through the *
 
 Desktop screenshots show the Windows/Linux application: dashboard, batch processor, account manager and configuration panels.
 
-Screenshots are posted on the official channels. If you need a specific view, contact the [official Telegram](https://t.me/i3scly).
+Screenshots are posted on the official channels. If you need a specific view, contact the [official Telegram](https://t.me/iEsclyV2).
 
 ---
 
@@ -42,7 +42,7 @@ Project demonstrations, customer work examples and feature previews are regularl
 |---------|---------|------|
 | 🎬 Work Showcase | Demonstrations and feature previews | <https://t.me/+Q1JOkBB4a5w2MGZh> |
 | ✅ Customer Vouches | Verified customer feedback | <https://t.me/fameGotCursed> |
-| 💬 Official Telegram | Support and announcements | <https://t.me/i3scly> |
+| 💬 Official Telegram | Support and announcements | <https://t.me/iEsclyV2> |
 | 📺 YouTube | Video demonstrations | <https://youtube.com/@iEscly> |
 
 ---

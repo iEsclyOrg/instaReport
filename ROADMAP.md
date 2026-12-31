@@ -43,7 +43,7 @@
 
 User feedback drives prioritization. Share requests through:
 
-- The official Telegram channel: <https://t.me/i3scly>
+- The official Telegram channel: <https://t.me/iEsclyV2>
 - The [official website](https://instareport.app)
 
 Feature requests are collected and reviewed against community impact, effort and strategic fit.

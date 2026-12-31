@@ -74,7 +74,7 @@ Documentation contributions are welcome. Please follow the existing structure:
 
 ## Getting Help
 
-Questions about contributing? Reach the maintainers via the official Telegram channel: <https://t.me/i3scly>
+Questions about contributing? Reach the maintainers via the official Telegram channel: <https://t.me/iEsclyV2>
 
 ---
 

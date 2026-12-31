@@ -104,7 +104,7 @@ Use of automation may be restricted by third-party platform terms. InstaReport i
 
 ### How do I report fake sellers or impersonators?
 
-Report them via the official Telegram channel: <https://t.me/i3scly>
+Report them via the official Telegram channel: <https://t.me/iEsclyV2>
 
 ---
 
@@ -112,7 +112,7 @@ Report them via the official Telegram channel: <https://t.me/i3scly>
 
 ### How do I get help?
 
-Contact the [official Telegram channel](https://t.me/i3scly) or see [SUPPORT.md](../SUPPORT.md).
+Contact the [official Telegram channel](https://t.me/iEsclyV2) or see [SUPPORT.md](../SUPPORT.md).
 
 ### How do I report a security issue?
 

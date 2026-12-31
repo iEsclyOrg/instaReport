@@ -6,7 +6,7 @@
 
 ## Fastest Way to Get Help
 
-The official support channel is the **Telegram bot / channel**: <https://t.me/i3scly>
+The official support channel is the **Telegram bot / channel**: <https://t.me/iEsclyV2>
 
 This is the fastest and most reliable way to reach the team. Support is available for license issues, installation problems, account questions and general assistance.
 
@@ -56,7 +56,7 @@ Refund eligibility follows the terms published on the [official pricing page](ht
 
 - Support is provided through **official channels only**. We cannot assist with purchases or downloads from third-party sellers.
 - Never share your license key or personal credentials in public chats.
-- Beware of scammers impersonating the team — the only official Telegram is <https://t.me/i3scly>.
+- Beware of scammers impersonating the team — the only official Telegram is <https://t.me/iEsclyV2>.
 
 ---
 
