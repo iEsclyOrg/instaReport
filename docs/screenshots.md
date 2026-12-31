@@ -40,7 +40,7 @@ Project demonstrations, customer work examples and feature previews are regularl
 
 | Channel | Purpose | Link |
 |---------|---------|------|
-| 🎬 Work Showcase | Demonstrations and feature previews | <https://t.me/+Q1JOkBB4a5w2MGZh> |
+| 🎬 Work Showcase | Demonstrations and feature previews | <https://t.me/+WNku3esLPrMwYTQ1> |
 | ✅ Customer Vouches | Verified customer feedback | <https://t.me/fameGotCursed> |
 | 💬 Official Telegram | Support and announcements | <https://t.me/iEsclyV2> |
 | 📺 YouTube | Video demonstrations | <https://youtube.com/@iEscly> |
