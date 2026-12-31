@@ -16,7 +16,7 @@ The official InstaReport **Discord bot** provides the same operations as the [Te
 
 It shares the same engine, licensing and backend as the Telegram bot — **activate your license once and use it from either platform.**
 
-**Join the official server:** <https://discord.com/invite/v6ebT5aFx>
+**Join the official server:** <https://discord.com/invite/Cjtuxx5Ub8>
 
 Premium users unlock the full feature set through their activated license.
 
@@ -24,7 +24,7 @@ Premium users unlock the full feature set through their activated license.
 
 ## Getting Started
 
-1. Join the official server: <https://discord.com/invite/v6ebT5aFx>
+1. Join the official server: <https://discord.com/invite/Cjtuxx5Ub8>
 2. Run `/start` to see the welcome screen.
 3. Run `/activate` and enter your license code.
 4. Run `/status` to confirm your configuration and license.

@@ -84,7 +84,7 @@ Windows 10/11, Ubuntu, Kali Linux, Debian, Android (Termux), the cloud-hosted Te
 
 ### Is there a Discord bot?
 
-Yes. The same engine, backend and license power a **Discord bot** available in the official server: <https://discord.com/invite/v6ebT5aFx>. Your license works across both the Telegram and Discord bots.
+Yes. The same engine, backend and license power a **Discord bot** available in the official server: <https://discord.com/invite/Cjtuxx5Ub8>. Your license works across both the Telegram and Discord bots.
 
 ### Is Python required?
 

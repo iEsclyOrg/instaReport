@@ -149,7 +149,7 @@ The bot is **cloud-hosted** and designed to operate 24/7.
 
 ### Is there a Discord bot?
 
-Yes. The same engine, backend and license power a **Discord bot** available in the official server: <https://discord.com/invite/v6ebT5aFx>
+Yes. The same engine, backend and license power a **Discord bot** available in the official server: <https://discord.com/invite/Cjtuxx5Ub8>
 
 ### Do I need a separate license for Discord?
 

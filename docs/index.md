@@ -53,7 +53,7 @@ This documentation covers everything you need to know about **InstaReport** — 
 
 - 🌐 **Official Website:** <https://instareport.app>
 - 💬 **Official Telegram:** <https://t.me/i3scly>
-- 🎮 **Official Discord:** <https://discord.com/invite/v6ebT5aFx>
+- 🎮 **Official Discord:** <https://discord.com/invite/Cjtuxx5Ub8>
 - 💎 **Pricing:** <https://instareport.app/pricing>
 - 📝 **Online Changelog:** <https://instareport.app/changelog>
 
