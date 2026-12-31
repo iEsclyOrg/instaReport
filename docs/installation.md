@@ -20,7 +20,7 @@ InstaReport ships as **standalone binaries** for Windows and Linux, and a **Pyth
 |----------|------|
 | Official Website | <https://instareport.app> |
 | Official GitHub | <https://github.com/iEsclyOrg/instaReport> |
-| Official Telegram | <https://t.me/iescly> |
+| Official Telegram | <https://t.me/i3scly> |
 
 ---
 
@@ -113,7 +113,7 @@ python InstaReport.py
 
 ## 💬 Telegram Bot
 
-The cloud-hosted Telegram bot is available at [@instaReportV2Bot](https://t.me/instaReportV2Bot). No installation is required — just open the chat and activate your license.
+The cloud-hosted Telegram bot is available at [@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot). No installation is required — just open the chat and activate your license.
 
 ---
 
@@ -130,7 +130,7 @@ See the [License Guide](../LICENSE_GUIDE.md) for full licensing terms.
 
 ## Troubleshooting
 
-Having trouble? See the [Troubleshooting Guide](troubleshooting.md) or [FAQ](../FAQ.md). For further help, contact the [official Telegram channel](https://t.me/iescly).
+Having trouble? See the [Troubleshooting Guide](troubleshooting.md) or [FAQ](../FAQ.md). For further help, contact the [official Telegram channel](https://t.me/i3scly).
 
 ---
 

@@ -82,7 +82,7 @@ chmod +x InstaReport-Linux-x86_64.bin
 
 ### Bot not responding
 
-- Confirm you messaged the **official** bot: <https://t.me/instaReportV2Bot>
+- Confirm you messaged the **official** bot: <https://t.me/i3sclyinstaReportBot>
 - The bot is cloud-hosted; brief outages may occur.
 
 ### Commands don't work
@@ -103,7 +103,7 @@ chmod +x InstaReport-Linux-x86_64.bin
 
 ## Still Stuck?
 
-Contact the official support team via Telegram: <https://t.me/iescly>
+Contact the official support team via Telegram: <https://t.me/i3scly>
 
 Include your **platform**, **version** and a clear description of the problem to speed up resolution. See [SUPPORT.md](../SUPPORT.md) for details.
 

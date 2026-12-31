@@ -97,7 +97,7 @@ No. Licenses are bound to a device hardware ID and validated online.
 
 - Verify you are connected to the internet.
 - Verify the key was entered exactly as provided (no extra spaces).
-- Contact support via the [official Telegram channel](https://t.me/iescly).
+- Contact support via the [official Telegram channel](https://t.me/i3scly).
 
 ### My license expired — what now?
 
@@ -129,7 +129,7 @@ Before each campaign run, every account is tested for a valid login session. Dea
 
 ### Where is the official bot?
 
-The official Telegram bot is [@instaReportV2Bot](https://t.me/instaReportV2Bot).
+The official Telegram bot is [@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot).
 
 ### Do I need a license to use the bot?
 

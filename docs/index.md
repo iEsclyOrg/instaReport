@@ -52,7 +52,7 @@ This documentation covers everything you need to know about **InstaReport** — 
 ## Quick Links
 
 - 🌐 **Official Website:** <https://instareport.app>
-- 💬 **Official Telegram:** <https://t.me/iescly>
+- 💬 **Official Telegram:** <https://t.me/i3scly>
 - 🎮 **Official Discord:** <https://discord.com/invite/v6ebT5aFx>
 - 💎 **Pricing:** <https://instareport.app/pricing>
 - 📝 **Online Changelog:** <https://instareport.app/changelog>

@@ -19,7 +19,7 @@ Only the **latest release** receives security fixes. Please always update to the
 
 Please **do not open a public issue** for security vulnerabilities. Instead, report them privately:
 
-- **Email / Contact:** reach the team via the official Telegram channel: <https://t.me/iescly>
+- **Email / Contact:** reach the team via the official Telegram channel: <https://t.me/i3scly>
 - **Preferred:** private message on Telegram with the subject **`[SECURITY]`**
 
 When reporting, please include:
@@ -46,7 +46,7 @@ When reporting, please include:
 - Only download InstaReport from the **official** resources:
   - Website: <https://instareport.app>
   - GitHub: <https://github.com/iEsclyOrg/instaReport>
-  - Telegram: <https://t.me/iescly>
+  - Telegram: <https://t.me/i3scly>
 - Beware of **fake copies** and impersonators. Always verify the channel before downloading software or purchasing licenses.
 - Never share your license key or hardware-ID information publicly.
 - Keep your software updated to the latest version.

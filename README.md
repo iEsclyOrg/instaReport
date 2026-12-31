@@ -20,7 +20,7 @@ Originally created under the **Credly** project, later known as **iEscly**, now 
 
 [![Official Website](https://img.shields.io/badge/Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://instareport.app)
 [![Purchase License](https://img.shields.io/badge/Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://instareport.app/pricing)
-[![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@iEsclyinstaReportBot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/iEsclyinstaReportBot)
+[![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@iEsclyinstaReportBot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/i3sclyinstaReportBot)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/)
 [![GitHub](https://img.shields.io/badge/GitHub-Official_Repository-181717?style=for-the-badge&logo=github)](https://github.com/iEsclyOrg/InstaReport)
 
@@ -34,7 +34,7 @@ Originally created under the **Credly** project, later known as **iEscly**, now 
 
 ---
 
-> **Telegram account notice (Dec 2026).** My previous Telegram account **@iEscly** — and everything under it: groups, channels, bots, the proof channel and the vouch channels — was **banned and deleted in a targeted ban by a competitor/enemy**. It was not a voluntary deletion. New handles: **[@i3scly](https://t.me/i3scly)** (main / support), **[@fameGotCursed](https://t.me/fameGotCursed)** (vouches / NFT), bot **[@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot)**. InstaReport keeps running — licences, downloads, proofs and the Discord bot are unaffected.
+> **Telegram account notice (Dec 2026).** My previous Telegram account **@iEscly** — and everything under it: groups, channels, bots, the proof channel and the vouch channels — was **banned and deleted in a targeted ban by a competitor/enemy**. It was not a voluntary deletion. New handles: **[@i3scly](https://t.me/i3scly)** (main / support), **[@fameGotCursed](https://t.me/fameGotCursed)** (vouches / NFT), bot **[@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot)**. InstaReport keeps running — licences, downloads, proofs and the Discord bot are unaffected.
 
 ---
 
@@ -71,7 +71,7 @@ This repository is the **only** official source of InstaReport builds and docume
 
 - **Website / License hub:** <https://instareport.app>
 - **GitHub repository:** [github.com/iEsclyOrg/InstaReport](https://github.com/iEsclyOrg/InstaReport)
-- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot)
+- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot)
 - **Telegram channel:** [@i3scly](https://t.me/i3scly) (announcements + support)
 - **Vouches / NFT:** [@fameGotCursed](https://t.me/fameGotCursed)
 - **Support:** [@i3scly](https://t.me/i3scly) on Telegram
@@ -272,7 +272,7 @@ Licenses are validated **online** and bound to your device hardware ID. Your pla
 
 ## Telegram Bot
 
-The cloud-hosted Telegram bot is available at [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot). No installation required - activate your license and use it from any device.
+The cloud-hosted Telegram bot is available at [@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot). No installation required - activate your license and use it from any device.
 
 ### User Commands
 
@@ -386,7 +386,7 @@ The application stops until you renew. Your accounts and history stay where they
 ## Community
 
 - **Telegram channel:** [@i3scly](https://t.me/i3scly) - announcements, updates and support.
-- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot) - run reports from your phone.
+- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/i3sclyinstaReportBot) - run reports from your phone.
 - **Discord:** the Discord bot runs in our community server.
 - **Vouches:** [@fameGotCursed](https://t.me/fameGotCursed) - public vouches from buyers.
 - **Support:** [@i3scly](https://t.me/i3scly)

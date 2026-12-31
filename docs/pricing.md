@@ -58,7 +58,7 @@ Multiple license plans are available to suit different usage levels. Plan detail
 
 Refund eligibility follows the terms published on the pricing page. To request a refund, contact support via the official Telegram channel with your purchase details.
 
-- 💬 **Support:** <https://t.me/iescly>
+- 💬 **Support:** <https://t.me/i3scly>
 
 ---
 
@@ -81,7 +81,7 @@ Licensing is commercial. Check the pricing page for any current trial options.
 ## Important
 
 - Only purchase through the **official website** — do not buy from third-party sellers.
-- Always verify the official Telegram channel: <https://t.me/iescly>
+- Always verify the official Telegram channel: <https://t.me/i3scly>
 
 ---
 
