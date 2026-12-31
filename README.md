@@ -20,17 +20,21 @@ Originally created under the **Credly** project, later known as **iEscly**, now 
 
 [![Official Website](https://img.shields.io/badge/Official_Website-Visit_Now-7c3aed?style=for-the-badge&logo=web)](https://instareport.app)
 [![Purchase License](https://img.shields.io/badge/Purchase_License-Available-16a34a?style=for-the-badge&logo=security)](https://instareport.app/pricing)
-[![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@instaReportV2Bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/instaReportV2Bot)
+[![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@iEsclyinstaReportBot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/iEsclyinstaReportBot)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/)
 [![GitHub](https://img.shields.io/badge/GitHub-Official_Repository-181717?style=for-the-badge&logo=github)](https://github.com/iEsclyOrg/InstaReport)
 
 [![GitHub stars](https://img.shields.io/github/stars/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/iEsclyOrg/InstaReport/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/iEsclyOrg/InstaReport/network)
-[![Version](https://img.shields.io/badge/Version-v9.0.4-7c3aed?style=for-the-badge&logo=semver)](https://github.com/iEsclyOrg/InstaReport/releases)
+[![Version](https://img.shields.io/badge/Version-v9.0.7-7c3aed?style=for-the-badge&logo=semver)](https://github.com/iEsclyOrg/InstaReport/releases/tag/v9.0.7)
 [![GitHub last commit](https://img.shields.io/github/last-commit/iEsclyOrg/InstaReport?style=for-the-badge&logo=github&color=16a34a)](https://github.com/iEsclyOrg/InstaReport/commits/main)
 [![License](https://img.shields.io/badge/License-Proprietary-7c3aed?style=for-the-badge&logo=shield)](LICENSE_GUIDE.md)
 
 </div>
+
+---
+
+> **Telegram account notice (Dec 2026).** My previous Telegram account **@iEscly** — and everything under it: groups, channels, bots, the proof channel and the vouch channels — was **banned and deleted in a targeted ban by a competitor/enemy**. It was not a voluntary deletion. New handles: **[@i3scly](https://t.me/i3scly)** (main / support), **[@fameGotCursed](https://t.me/fameGotCursed)** (vouches / NFT), bot **[@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot)**. InstaReport keeps running — licences, downloads, proofs and the Discord bot are unaffected.
 
 ---
 
@@ -67,9 +71,10 @@ This repository is the **only** official source of InstaReport builds and docume
 
 - **Website / License hub:** <https://instareport.app>
 - **GitHub repository:** [github.com/iEsclyOrg/InstaReport](https://github.com/iEsclyOrg/InstaReport)
-- **Telegram bot:** [@instaReportV2Bot](https://t.me/instaReportV2Bot)
-- **Telegram channel:** [@iEscly](https://t.me/iEscly)
-- **Support:** [@iEscly](https://t.me/iEscly) on Telegram
+- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot)
+- **Telegram channel:** [@i3scly](https://t.me/i3scly) (announcements + support)
+- **Vouches / NFT:** [@fameGotCursed](https://t.me/fameGotCursed)
+- **Support:** [@i3scly](https://t.me/i3scly) on Telegram
 
 Anything distributed outside these channels is **not** an official build.
 
@@ -98,7 +103,7 @@ Be aware of:
 - Unofficial Telegram accounts, Discord servers, or websites claiming to sell licenses.
 - "Leaked source" repositories — the real codebase is not public, and copies claiming otherwise are not genuine.
 
-If you are unsure whether something is official, ask on the [official Telegram channel](https://t.me/iEscly) before buying or installing.
+If you are unsure whether something is official, ask on the [official Telegram channel](https://t.me/i3scly) before buying or installing.
 
 ---
 
@@ -154,8 +159,8 @@ If you are unsure whether something is official, ask on the [official Telegram c
 | Linux (AppImage) | Supported |
 | macOS (Apple Silicon) | Supported - included with 1-Year and Lifetime plans |
 | macOS (Intel) | Supported - included with 1-Year and Lifetime plans |
-| Android | Via the Telegram / Discord bots, or contact [@iEscly](https://t.me/iEscly) for a device build |
-| iOS | Via the Telegram / Discord bots, or contact [@iEscly](https://t.me/iEscly) for a device build |
+| Android | Via the Telegram / Discord bots, or contact [@i3scly](https://t.me/i3scly) for a device build |
+| iOS | Via the Telegram / Discord bots, or contact [@i3scly](https://t.me/i3scly) for a device build |
 
 The desktop application bundles its own WebDriver and browser automation. There is nothing to install separately.
 
@@ -267,7 +272,7 @@ Licenses are validated **online** and bound to your device hardware ID. Your pla
 
 ## Telegram Bot
 
-The cloud-hosted Telegram bot is available at [@instaReportV2Bot](https://t.me/instaReportV2Bot). No installation required - activate your license and use it from any device.
+The cloud-hosted Telegram bot is available at [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot). No installation required - activate your license and use it from any device.
 
 ### User Commands
 
@@ -380,11 +385,11 @@ The application stops until you renew. Your accounts and history stay where they
 
 ## Community
 
-- **Telegram channel:** [@iEscly](https://t.me/iEscly) - announcements, updates and support.
-- **Telegram bot:** [@instaReportV2Bot](https://t.me/instaReportV2Bot) - run reports from your phone.
+- **Telegram channel:** [@i3scly](https://t.me/i3scly) - announcements, updates and support.
+- **Telegram bot:** [@iEsclyinstaReportBot](https://t.me/iEsclyinstaReportBot) - run reports from your phone.
 - **Discord:** the Discord bot runs in our community server.
-- **Vouches:** [@ivouchiEscly](https://t.me/ivouchiEscly) - public vouches from buyers.
-- **Support:** [@iEscly](https://t.me/iEscly)
+- **Vouches:** [@fameGotCursed](https://t.me/fameGotCursed) - public vouches from buyers.
+- **Support:** [@i3scly](https://t.me/i3scly)
 
 ---
 
